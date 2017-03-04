@@ -9,6 +9,6 @@ Here I'll try to describe the whole process that leads to simplification of deve
 # Infrastructure
 ## Development
 ### IDE
-#### Eclipse (Neon.2) + necessary Plug-Ins:
+#### [Eclipse (Neon.2) + necessary Plug-Ins:](https://github.com/HerrRomich/budget/wiki/Eclipse-(Neon.2)---necessary-Plug-Ins)
 
 #### VS Code
