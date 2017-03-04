@@ -1,6 +1,6 @@
 # Eclipse (Neon.2) + necessary Plug-Ins
 For optimal performance it should be installed a bare version of [Eclipse SDK](http://download.eclipse.org/eclipse/downloads/). All necessary Plug-ins will be installed afterwards.
-## +Following updates:
+## +Following Eclipse project updates:
 
 * Eclipse Java development tools
  * Eclipse Java development tools
@@ -11,6 +11,31 @@ For optimal performance it should be installed a bare version of [Eclipse SDK](h
 * Equinox Target Components
  * Equinox Target Components 
 
+## and Eclipse features:
+* Collaboration
+ * Eclipse Git Team Provider
+ * Eclipse Git Team Provider - Gitflow support
+ * Eclipse Git Team Provider - Task focused interface
+ * Eclipse GitHub integration with task focused interface
+ * Mylyn Builds Connector: Hudson/Jenkins (optional)
+ * Mylyn Context Connector: Eclipse IDE
+ * Mylyn Context Connector: Java Development
+ * Mylyn Task List (optional)
+ * Mylyn Task-Focused Interface (optional)
+ * Mylyn Versions Connector: Git (optional)
+ * Mylyn WikiText (optional)
+* Programming Languages
+ * Code Recommenders for Java Developers
+ * Code Recommenders Mylyn Integration
+ * Code Recommenders Snipmatch
+ * Eclipse XML Editors and Tools
+ * Javadocs Help Feature
+* Web, XML, Java EE and OSGi Enterprise Development	
+ * CXF Web Services
+ * Dali Java Persistence Tools - EclipseLink DBWS Support
+ * Dali Java Persistence Tools - EclipseLink JAXB Support
+ * Dali Java Persistence Tools - EclipseLink JPA Support
+ * Eclipse XSL Developer Tools
 
 ## Plug-Ins:
  [Bndtools](https://dl.bintray.com/bndtools/bndtools/latest/) is an Eclipse-based development environment for OSGi bundles and applications, based on Bnd.
