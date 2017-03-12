@@ -38,5 +38,7 @@ For optimal performance it should be installed a bare version of [Eclipse SDK](h
  * Eclipse XSL Developer Tools
 
 ## Plug-Ins:
+
  [Bndtools](https://dl.bintray.com/bndtools/bndtools/latest/) is an Eclipse-based development environment for OSGi bundles and applications, based on Bnd.
+
  [Infinitest](https://infinitest.github.io/) is a continuous test runner for Java, and is valuable to developers using JUnit
