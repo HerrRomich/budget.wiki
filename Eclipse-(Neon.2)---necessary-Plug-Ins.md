@@ -3,27 +3,27 @@ For optimal performance it should be installed a bare version of [Eclipse SDK](h
 ## +Following Eclipse project updates:
 
 * Eclipse Java development tools
- * Eclipse Java development tools
+  * Eclipse Java development tools
 
 * Eclipse Tests, Tools, Examples, and Extras
- * Eclipse Test Framework
+  * Eclipse Test Framework
 
 * Equinox Target Components
- * Equinox Target Components 
+  * Equinox Target Components 
 
 ## and Eclipse features:
 * Collaboration
- * Eclipse Git Team Provider
- * Eclipse Git Team Provider - Gitflow support
- * Eclipse Git Team Provider - Task focused interface
- * Eclipse GitHub integration with task focused interface
- * Mylyn Builds Connector: Hudson/Jenkins (optional)
- * Mylyn Context Connector: Eclipse IDE
- * Mylyn Context Connector: Java Development
- * Mylyn Task List (optional)
- * Mylyn Task-Focused Interface (optional)
- * Mylyn Versions Connector: Git (optional)
- * Mylyn WikiText (optional)
+  * Eclipse Git integration for Eclipse
+  * Eclipse Git integration for Eclipse - Gitflow support
+  * Eclipse Git integration for Eclipse - Task focused interface
+  * Eclipse GitHub integration with task focused interface
+  * Mylyn Builds Connector: Hudson/Jenkins (optional)
+  * Mylyn Context Connector: Eclipse IDE
+  * Mylyn Context Connector: Java Development
+  * Mylyn Task List (optional)
+  * Mylyn Task-Focused Interface (optional)
+  * Mylyn Versions Connector: Git (optional)
+  * Mylyn WikiText (optional)
 * Programming Languages
  * Code Recommenders for Java Developers
  * Code Recommenders Mylyn Integration
