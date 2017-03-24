@@ -25,17 +25,17 @@ For optimal performance it should be installed a bare version of [Eclipse SDK](h
   * Mylyn Versions Connector: Git (optional)
   * Mylyn WikiText (optional)
 * Programming Languages
- * Code Recommenders for Java Developers
- * Code Recommenders Mylyn Integration
- * Code Recommenders Snipmatch
- * Eclipse XML Editors and Tools
- * Javadocs Help Feature
+  * Code Recommenders for Java Developers
+  * Code Recommenders Mylyn Integration
+  * Code Recommenders Snipmatch
+  * Eclipse XML Editors and Tools
+  * Javadocs Help Feature
 * Web, XML, Java EE and OSGi Enterprise Development	
- * CXF Web Services
- * Dali Java Persistence Tools - EclipseLink DBWS Support
- * Dali Java Persistence Tools - EclipseLink JAXB Support
- * Dali Java Persistence Tools - EclipseLink JPA Support
- * Eclipse XSL Developer Tools
+  * CXF Web Services
+  * Dali Java Persistence Tools - EclipseLink DBWS Support
+  * Dali Java Persistence Tools - EclipseLink JAXB Support
+  * Dali Java Persistence Tools - EclipseLink JPA Support
+  * Eclipse XSL Developer Tools
 
 ## Plug-Ins:
 
