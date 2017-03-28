@@ -44,3 +44,5 @@ For optimal performance it should be installed a bare version of [Eclipse SDK](h
  [Infinitest(Optional. Corrupts autorefresh of workspace)](https://infinitest.github.io/) is a continuous test runner for Java, and is valuable to developers using JUnit.
  
  The Checkstyle Plugin [(eclipse-cs)](http://eclipse-cs.sourceforge.net/update/) integrates the well-known source code analyzer Checkstyle into the Eclipse IDE.
+
+ AspectJ Development Tools [(AJDT)](http://download.eclipse.org/tools/ajdt/46/dev/update) project provides Eclipse platform based tool support for AOSD with AspectJ
